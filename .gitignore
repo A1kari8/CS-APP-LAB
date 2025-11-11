@@ -1,0 +1,11 @@
+*/*.doc
+*/*.docx
+*/*.pdf
+*/*.odt
+*/*.ods
+*/.cache
+*/build
+*/*.o
+*/*.out
+*/*.s
+*/*.i
